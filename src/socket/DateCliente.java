@@ -18,7 +18,7 @@ public class DateCliente {
 		try{
 			//creamos un socket y conectándose al puerto que ese
 			//servidor esta escuchando
-			Socket sock = new Socket("10.10.24.87", 6013);
+			Socket sock = new Socket("127.0.0.1", 6013);
 
 			//recibe los datos del servidor
 			InputStream in = sock.getInputStream();
